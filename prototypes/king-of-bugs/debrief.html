@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Debrief Ronde 1 — King of Bugs</title>
+<title>Debrief Ronde 1 · King of Bugs</title>
 <style>
   :root {
     --cream: #141a26;
@@ -392,7 +392,7 @@
   <div class="stage">
     <!-- SLIDE 1: INTERACTIVE CLASS POLL -->
     <section class="slide active">
-      <div class="tag">BEDAH HASIL RONDE 1 &middot; ANGKAT TANGAN!</div>
+      <div class="tag">BEDAH HASIL RONDE 1</div>
       <h1>Gimana Rasanya Ronde Pertama Tadi?</h1>
       <div class="grid-3">
         <div class="card bad poll-card" data-poll="0">
@@ -419,7 +419,7 @@
 
     <!-- SLIDE 2: INTERACTIVE SCORE SIMULATOR -->
     <section class="slide">
-      <div class="tag teal">EVALUASI #1 &middot; SIMULATOR SKOR</div>
+      <div class="tag teal">SIMULATOR SKOR</div>
       <h2>Kenapa Level Mustahil Malah Rugi Poin?</h2>
       <div class="split">
         <div class="sim-panel">
@@ -455,7 +455,7 @@
 
     <!-- SLIDE 3: LIVE COMBO SIMULATOR -->
     <section class="slide">
-      <div class="tag">EVALUASI #2 &middot; LIVE DEMO COMBO</div>
+      <div class="tag">LIVE DEMO COMBO</div>
       <h2>3 Combo Trap Paling Efektif (Budget 12 Poin)</h2>
       <div class="split">
         <div class="canvas-frame">
@@ -487,7 +487,7 @@
 
     <!-- SLIDE 4: LIVE STAGE 1-5 PREVIEW -->
     <section class="slide">
-      <div class="tag teal">EVALUASI #3 &middot; SNEAK PEEK STAGE 2–5</div>
+      <div class="tag teal">SNEAK PEEK STAGE 2–5</div>
       <h2>Panggung Makin Seru: Ada Bukit &amp; Trap Bawaan!</h2>
       <div class="split">
         <div class="canvas-frame">
@@ -505,7 +505,7 @@
           <div class="card">
             <h3>Aturan Terrain Baru</h3>
             <ul>
-              <li>Bug nabrak tembok tinggi &rarr; <strong>otomatis putar balik</strong>.</li>
+              <li>Bug nabrak tembok tinggi: <strong>otomatis putar balik</strong>.</li>
               <li><em>Null Pit</em> hanya bisa dipasang di dasar lembah.</li>
               <li>Pin merah = <strong>trap bawaan</strong> (nggak bisa dihapus!).</li>
             </ul>
@@ -513,7 +513,7 @@
           <div class="card bad">
             <h3>Awas Auto-Trim!</h3>
             <ul>
-              <li>Waktu habis tapi belum <strong>LOCK LEVEL</strong> &rarr; bot akan potong trap-mu!</li>
+              <li>Waktu habis tapi belum <strong>LOCK LEVEL</strong>: bot akan potong trap-mu!</li>
             </ul>
           </div>
         </div>
@@ -522,7 +522,7 @@
 
     <!-- SLIDE 5: STACK TRACE & FAIR PLAY -->
     <section class="slide">
-      <div class="tag coral">EVALUASI #4 &middot; FEEDBACK &amp; FAIR PLAY</div>
+      <div class="tag coral">FEEDBACK &amp; FAIR PLAY</div>
       <h2>Kematian yang Adil Bikin Pemain Belajar</h2>
       <div class="grid-2">
         <div class="card amber">
@@ -545,12 +545,12 @@
           </ul>
         </div>
       </div>
-      <div class="callout"><strong>Fun Fact:</strong> Di studio game beneran, tim <em>QA (Quality Assurance)</em> tugasnya persis kayak fase <strong>Test Run</strong> kalian!</div>
+      <div class="callout">Di studio game beneran, tim <em>QA (Quality Assurance)</em> tugasnya persis kayak fase <strong>Test Run</strong> kalian!</div>
     </section>
 
     <!-- SLIDE 6: INTERACTIVE LAUNCH CHECKLIST -->
     <section class="slide">
-      <div class="tag green">MISI RONDE 2 &amp; 3 &middot; KLIK UNTUK CENTANG!</div>
+      <div class="tag green">MISI RONDE 2 &amp; 3</div>
       <h1>4 Cek Wajib Sebelum Tekan LOCK LEVEL</h1>
       <ul class="checklist" id="checks">
         <li><div class="chk-box"></div><div><strong>1. Ada Alurnya (Pacing)</strong>Pemanasan di awal, combo di tengah, klimaks di akhir.</div></li>
@@ -558,7 +558,7 @@
         <li><div class="chk-box"></div><div><strong>3. Pakai Combo Pintar</strong>Minimal gabung 2 jenis trap berbeda (jangan spam!).</div></li>
         <li><div class="chk-box"></div><div><strong>4. Wajib Dapat Fair Bonus</strong>Lolos Test Run dengan skill, bukan hoki!</div></li>
       </ul>
-      <div class="ready-banner" id="readyBanner">Centang semua 4 poin di atas bareng kelas! (Reminder: 1 HP operator per tim saat Build)</div>
+      <div class="ready-banner" id="readyBanner">Centang semua 4 poin di atas bareng kelas! (1 HP operator per tim saat Build)</div>
     </section>
   </div>
 
@@ -566,8 +566,8 @@
     <div class="hint-key">Navigasi: &larr; / &rarr; atau Spasi</div>
     <div class="dots" id="dots"></div>
     <div class="btn-group">
-      <button class="nav" id="prev">&larr; Sebelumnya</button>
-      <button class="nav pri" id="next">Berikutnya &rarr;</button>
+      <button class="nav" id="prev">Sebelumnya</button>
+      <button class="nav pri" id="next">Berikutnya</button>
     </div>
   </div>
 </div>
@@ -603,7 +603,7 @@
     counter.textContent = `${idx + 1} / ${slides.length}`;
     pbar.style.width = `${((idx + 1) / slides.length) * 100}%`;
     prevBtn.disabled = idx === 0;
-    nextBtn.textContent = idx === slides.length - 1 ? 'Lanjut Ronde 2!' : 'Berikutnya →';
+    nextBtn.textContent = idx === slides.length - 1 ? 'Lanjut Ronde 2!' : 'Berikutnya';
   }
 
   prevBtn.onclick = () => go(idx - 1);

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Level Design 101 — King of Bugs</title>
+<title>Level Design 101 · King of Bugs</title>
 <style>
   :root {
     --cream: #141a26;
@@ -451,7 +451,7 @@
 
     <!-- SLIDE 2: INTERACTIVE FLOW STATE -->
     <section class="slide">
-      <div class="tag">RAHASIA #1 &middot; ZONA SERU (FLOW)</div>
+      <div class="tag">ZONA SERU (FLOW)</div>
       <h2>Jangan Bikin Bosen, Jangan Bikin Rage Quit!</h2>
       <div class="split rev">
         <div class="card-stack">
@@ -484,7 +484,7 @@
 
     <!-- SLIDE 3: CONSTRAINT & COMBO LIVE DEMO -->
     <section class="slide">
-      <div class="tag teal">RAHASIA #2 &middot; BUDGET 12 POIN</div>
+      <div class="tag teal">BUDGET 12 POIN</div>
       <h2>Modal Terbatas? Bikin Combo, Jangan Spam!</h2>
       <div class="split">
         <div class="canvas-frame">
@@ -516,7 +516,7 @@
 
     <!-- SLIDE 4: PACING 4 BABAK ALA NINTENDO -->
     <section class="slide">
-      <div class="tag">RAHASIA #3 &middot; RITME LEVEL (ALA SUPER MARIO)</div>
+      <div class="tag">RITME LEVEL (ALA SUPER MARIO)</div>
       <h2>Bikin Alur Cerita dari Kiri ke Kanan</h2>
       <div class="canvas-frame" style="padding:8px;">
         <div class="live-badge"><span class="live-dot"></span> ALUR 4 BABAK (KISH&#332;TENKETSU)</div>
@@ -544,27 +544,27 @@
 
     <!-- SLIDE 5: AFFORDANCE & LIVE TRAP GALLERY -->
     <section class="slide">
-      <div class="tag teal">RAHASIA #4 &middot; AFFORDANCE &amp; SINYAL</div>
+      <div class="tag teal">AFFORDANCE &amp; SINYAL</div>
       <h2>Tanpa Tutorial, Pemain Langsung Paham Bahayanya</h2>
       <div class="trap-grid" id="trapGallery"></div>
       <div class="play-cta" style="margin-top:14px;">
-        <span><strong>Aturan Adil (Telegraphing):</strong> Jangan pasang jebakan tepat di spawn (kolom 0–1) — kasih pemain waktu baca pola!</span>
+        <span><strong>Aturan Adil (Telegraphing):</strong> Jangan pasang jebakan tepat di spawn (kolom 0–1). Kasih pemain waktu baca pola!</span>
       </div>
     </section>
 
     <!-- SLIDE 6: PLAYABLE MINI-TEST (ITERATIVE DESIGN) -->
     <section class="slide">
-      <div class="tag coral">RAHASIA #5 &middot; PLAYTEST ITU WAJIB!</div>
+      <div class="tag coral">PLAYTEST ITU WAJIB!</div>
       <h2>Ide di Kepala &ne; Rasanya Pas Dimainin</h2>
       <div class="split">
         <div class="card-stack">
           <div class="card teal">
             <h3>Siklus Kerja Level Designer</h3>
             <ul>
-              <li><strong>1. Bikin</strong> &rarr; pasang trap sesuai strategi tim</li>
-              <li><strong>2. Test Run</strong> &rarr; mainin sendiri sampai lolos</li>
-              <li><strong>3. Evaluasi</strong> &rarr; terlalu susah atau terlalu gampang?</li>
-              <li><strong>4. Geser 1 Petak</strong> &rarr; tes ulang sampai pas!</li>
+              <li><strong>1. Bikin</strong>: pasang trap sesuai strategi tim</li>
+              <li><strong>2. Test Run</strong>: mainin sendiri sampai lolos</li>
+              <li><strong>3. Evaluasi</strong>: terlalu susah atau terlalu gampang?</li>
+              <li><strong>4. Geser 1 Petak</strong>: tes ulang sampai pas!</li>
             </ul>
           </div>
           <div class="card good">
@@ -590,11 +590,11 @@
   </div>
 
   <div class="controls">
-    <div class="hint-key">Slide: &larr; / &rarr; &nbsp;&middot;&nbsp; Slide 6: Spasi = Lompat</div>
+    <div class="hint-key">Navigasi: &larr; / &rarr; &nbsp;&middot;&nbsp; Slide 6: Spasi = Lompat</div>
     <div class="dots" id="dots"></div>
     <div class="btn-group">
-      <button class="nav" id="prev">&larr; Sebelumnya</button>
-      <button class="nav pri" id="next">Berikutnya &rarr;</button>
+      <button class="nav" id="prev">Sebelumnya</button>
+      <button class="nav pri" id="next">Berikutnya</button>
     </div>
   </div>
 </div>
@@ -633,7 +633,7 @@
     counter.textContent = `${idx + 1} / ${slides.length}`;
     pbar.style.width = `${((idx + 1) / slides.length) * 100}%`;
     prevBtn.disabled = idx === 0;
-    nextBtn.textContent = idx === slides.length - 1 ? 'Ayo Scan QR & Main!' : 'Berikutnya →';
+    nextBtn.textContent = idx === slides.length - 1 ? 'Ayo Scan QR & Main!' : 'Berikutnya';
   }
 
   prevBtn.onclick = () => go(idx - 1);
@@ -652,7 +652,7 @@
       badge: 'SIMULASI: TERLALU GAMPANG',
       cls: 'card amber',
       title: 'Terlalu Gampang (Bosen)',
-      items: ['1 duri doang &rarr; lawan langsung lewat tanpa mikir.', 'Nggak ada rasa tegang, poin builder minim (+0 gagal).', 'Reaksi pemain: <em>"Lah, udah gitu aja?"</em>']
+      items: ['1 duri doang: lawan langsung lewat tanpa mikir.', 'Nggak ada rasa tegang, poin builder minim (+0 gagal).', 'Reaksi pemain: <em>"Lah, udah gitu aja?"</em>']
     },
     flow: {
       lv: [{ k: 'pit', c: 3, r: 6 }, { k: 'firewall', c: 6, r: 6 }, { k: 'turret', c: 10, r: 5 }],
@@ -666,7 +666,7 @@
       badge: 'SIMULASI: RAGE QUIT (CURANG)',
       cls: 'card bad',
       title: 'Mustahil / Curang (Rage Quit!)',
-      items: ['Trap numpuk tanpa ruang mendarat &rarr; mati terus!', 'Timmu <strong>kehilangan +50 Fair Level Bonus</strong>.', 'Reaksi pemain: <em>"Apaan sih, nggak bisa dilewatin!"</em>']
+      items: ['Trap numpuk tanpa ruang mendarat: mati terus!', 'Timmu <strong>kehilangan +50 Fair Level Bonus</strong>.', 'Reaksi pemain: <em>"Apaan sih, nggak bisa dilewatin!"</em>']
     }
   };
   let flowRun = makeRunner(flowLevels.flow.lv, 0);
@@ -691,7 +691,7 @@
       badge: 'SPAM DURI (6 POIN)',
       cls: 'card bad',
       title: 'Spam Duri = Gampang Ditebak',
-      items: ['Semua bahaya polanya sama persis.', 'Pemain cukup hafal 1 ritme lompat &rarr; langsung tamat!']
+      items: ['Semua bahaya polanya sama persis.', 'Pemain cukup hafal 1 ritme lompat: langsung tamat!']
     },
     smart: {
       lv: [{ k: 'firewall', c: 4, r: 6 }, { k: 'pit', c: 6, r: 6 }, { k: 'breakpoint', c: 8, r: 6 }, { k: 'turret', c: 10, r: 5 }],
@@ -838,8 +838,8 @@
         const ev = Bugs.step(playLevel, playBug, playT, 1 / 60, playTap);
         playTap = false;
         if (ev) for (const e of ev) {
-          if (e.t === 'die') { playDeaths++; document.getElementById('playStatus').textContent = `Kena ${e.why.split(':')[0]}! (Mati: ${playDeaths}x) — Coba lagi!`; }
-          if (e.t === 'clear') { document.getElementById('playStatus').textContent = `LOLOS! (Mati ${playDeaths}x) — Klik layar untuk ulang.`; }
+          if (e.t === 'die') { playDeaths++; document.getElementById('playStatus').textContent = `Kena ${e.why.split(':')[0]}! (Mati: ${playDeaths}x) Coba lagi!`; }
+          if (e.t === 'clear') { document.getElementById('playStatus').textContent = `LOLOS! (Mati ${playDeaths}x) Klik layar untuk ulang.`; }
         }
       }
       ctx.clearRect(0, 0, cv.width, cv.height);
